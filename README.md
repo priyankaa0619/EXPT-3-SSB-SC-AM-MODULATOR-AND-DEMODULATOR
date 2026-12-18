@@ -39,12 +39,16 @@ demodulation.
  If any Error, correct it in code and execute again 
  Verify the generated waveform using Tabulation and Model Waveform 
 # TABULATION 
+<img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/ec0e0e6e-9af4-435d-869b-24351f74e7f4" />
 
 
 # CALCULATION 
+<img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/fe24ff52-b778-4f6b-af57-f196cd7e974c" />
 
 
 # MODEL GRAPH 
+<img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/93ab9632-472e-4eb5-a922-6a279a5a643b" />
 
 
 # RESULT
+Simulation of SSB-SC AM modulator and demodulator using SCILAB. Demonstrates the generation of a Single Sideband Suppressed Carrier signal by selecting one sideband and recovering the original message signal using coherent detection. Includes signal generation, modulation, demodulation and waveform analysis is verified
